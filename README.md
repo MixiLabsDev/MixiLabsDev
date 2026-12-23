@@ -2,7 +2,7 @@
 
 **Desarrollador Full-Stack .NET** en Ciudad de México. Trabajo con C#, SQL Server y Angular desde hace más de 5 años, sobre todo en backend: APIs, bases de datos e integraciones entre sistemas.
 
-[LinkedIn](https://www.linkedin.com/in/alexispc193)
+**[Prueba mis apps en el navegador](https://mixilabsdev.github.io)** | [LinkedIn](https://www.linkedin.com/in/alexispc193)
 
 ## Proyectos personales
 
