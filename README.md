@@ -23,6 +23,7 @@ Para llevar gastos compartidos sin perder la cuenta.
 Para que una familia organice el cuidado de una persona.
 - Tareas con horario, asignadas a un familiar o cuidador.
 - Citas, peticiones y avisos al teléfono.
+- **[Usar la demostración](https://mixilabsdev.github.io/family-care/)** | [Ver el código](https://github.com/MixiLabsDev/family-care)
 
 ## Cómo están hechas
 
@@ -39,7 +40,7 @@ flowchart LR
 - **APIs por capas** en .NET 10, con procedimientos almacenados en SQL Server.
 - **Salud financiera y Al día** comparten API, con más de 200 pruebas automáticas.
 
-El código es privado. Con gusto lo muestro y lo explico en una entrevista.
+El código de [Cuidado familiar](https://github.com/MixiLabsDev/family-care) es público. El de las otras dos es privado y con gusto lo explico.
 
 ## Tecnologías
 
